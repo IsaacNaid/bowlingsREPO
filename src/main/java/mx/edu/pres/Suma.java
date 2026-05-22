@@ -7,4 +7,8 @@ public class Suma {
         this.num1 = num1;
         this.num2 = num2;
     }
+    public double getNum1() {
+        return num1;
+    }
+    public void setNum1(double num1) {}
 }
